@@ -1,0 +1,16 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Vector store (rebuild locally — don't commit binary embeddings)
+chroma_store/
+
+# OS
+.DS_Store
+Thumbs.db
